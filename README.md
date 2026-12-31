@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # woman-s_football
 Role of women's football in peace through mega sport events and associated tourism using by data science and machine learning
 ==============
@@ -141,5 +141,3 @@ This project have  3 questionnaries:
 - Combine all data into a single dataframe
 - Normalizing the scores to a scale of 0 to 1
 - Grouping by feature and calculating the mean normalized score across sources
- 
->>>>>>> e5ec577 (Initial commit)
